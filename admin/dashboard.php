@@ -74,6 +74,121 @@ $categories = mysqli_fetch_assoc(
 
 <?php include("../includes/header.php"); ?>
 
+<style>
+
+/* Dashboard Main Area */
+.dashboard-content {
+    background: #f5f7fb;
+    min-height: 100vh;
+    padding: 35px !important;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    color: #6c757d;
+    font-size: 15px;
+}
+
+/* Dashboard Statistics Card */
+.dashboard-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e9edf3;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    min-height: 140px;
+}
+
+/* Hover Effect */
+.dashboard-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.09);
+}
+
+/* Top Color Line */
+.dashboard-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+}
+
+/* Card Colors */
+.dashboard-box.students::before {
+    background: #0d6efd;
+}
+
+.dashboard-box.books::before {
+    background: #198754;
+}
+
+.dashboard-box.departments::before {
+    background: #6f42c1;
+}
+
+.dashboard-box.courses::before {
+    background: #fd7e14;
+}
+
+.dashboard-box.semesters::before {
+    background: #0dcaf0;
+}
+
+.dashboard-box.categories::before {
+    background: #dc3545;
+}
+
+/* Card Number */
+.dashboard-box h3 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 12px;
+}
+
+/* Card Title */
+.dashboard-box p {
+    font-size: 15px;
+    color: #6c757d;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .dashboard-content {
+        padding: 20px !important;
+    }
+
+    .dashboard-header h2 {
+        font-size: 24px;
+    }
+
+    .dashboard-box {
+        padding: 20px;
+    }
+
+}
+
+</style>
+
 <div class="container-fluid">
 
     <div class="row">
